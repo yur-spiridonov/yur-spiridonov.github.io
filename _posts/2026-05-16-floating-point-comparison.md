@@ -131,12 +131,6 @@ This is not a claim that NPAt is more precise. The numerical results are identic
 
 ## What comes next
 
-The NPAt algorithm is open source and available on GitHub: [NPAt_algorithm](https://github.com/yur-spiridonov/NPAt_algorithm)
-
-The repository contains four programs:
-
-- Verification of bitwise identity with IEEE 754 over 10⁹ iterations
-- Performance benchmark: NPAt vs hardware FPU
-- Demonstration of the algorithm at different values of t (4…53)
+The NPAt SKq addition algorithm is open source and available on GitHub: [NPAt-SKq-addition](https://github.com/yur-spiridonov/NPAt-SKq-addition)
 
 The theoretical foundation of the NPAt paradigm — including a formal treatment of the q flag, guaranteed error bounds, and comparison with existing approaches — will be the subject of the next post.

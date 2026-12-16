@@ -79,6 +79,6 @@ This is why normalization, denormal numbers and signed zero disappear in NPAt â€
 
 ---
 
-*Source code and results: [github.com/yur-spiridonov/NPAt_algorithm](https://github.com/yur-spiridonov/NPAt_algorithm)*
+*Source code and results: [github.com/yur-spiridonov/NPAt-SKq-addition](https://github.com/yur-spiridonov/NPAt-SKq-addition)*
 
 *Bertin et al., "A floating-point library for integer processors", INRIA Research Report RR-5268, 2004.*
