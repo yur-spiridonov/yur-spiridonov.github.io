@@ -10,9 +10,9 @@ This site presents research on an alternative approach: the **NPAt format** — 
 
 ## NPAt Project
 
-**NPAt (Number with Point After t)** is a new numerical format and computational paradigm. The first algorithm built on the NPAt format — NPAt-algorithm — demonstrates:
+**NPAt (Number with Point After t)** is a new numerical format and computational paradigm. The first algorithm built on the NPAt format — NPAt SKq — demonstrates:
 
-- **×1.46–2.26 faster** than hardware FPU (`ADDSD`) across a wide range of input types
+- **×1.55–2.68 faster** than hardware FPU (`ADDSD`) for repeated addition of a constant addend (x1 + x2 + x2 + …); for general sequential accumulation the hardware FPU is faster
 - **Bit-exact IEEE 754 compatibility** — verified to 50 decimal places over 10⁹ iterations
 - **No FPU required** — integer ALU only
 - **No subnormal numbers** — all values handled by the same algorithm

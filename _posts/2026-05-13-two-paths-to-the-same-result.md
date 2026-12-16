@@ -63,7 +63,7 @@ In NPAt, precision is a user-defined parameter t. The same accumulation loop run
 | Normalization | Mandatory (Phase C) | Not required |
 | Precision | Fixed (SP or DP) | Parameter t from 4 to 53 bits |
 | IEEE 754 compatibility | Full (single precision) | Bit-exact for any t |
-| Speedup | ~30% vs previous library | ×1.46–2.26 vs hardware FPU |
+| Speedup | ~30% vs previous library | ×1.55–2.68 vs hardware FPU, constant addend only |
 
 ---
 
