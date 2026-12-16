@@ -30,7 +30,6 @@ This site presents research on an alternative approach: the **NPAt format** — 
 | --- | --- |
 | [NPAt-Core-Research](https://github.com/yur-spiridonov/NPAt-Core-Research) | Theoretical foundation of the NPAt format |
 | [NPAt-SKq-addition](https://github.com/yur-spiridonov/NPAt-SKq-addition) | NPAt SKq — addition bit-exact with IEEE 754, benchmarks and results — open source |
-| [npat-calculator](https://github.com/yur-spiridonov/npat-calculator) | Free Windows calculator built on the NPAt format — binary distribution, no installation required |
 
 ## Other Projects
 
