@@ -1,44 +1,14 @@
 ---
 layout: home
-list_title: "Latest Posts"
+list_title: "Posts"
 ---
 
-**Independent Researcher · Numerical Computing · CPU Architecture**
+Hello. My name is Iouri Spiridonov. I am an engineer and independent researcher from Canada, Newmarket (Ontario). For most of my life I worked on digital hardware, and now I think about how a computer calculates with fractional numbers.
 
-Newmarket, ON, Canada
+The IEEE 754 standard has been in use for forty years, and it works well. But the more closely I read it, the more questions I have. Above all: why is computer arithmetic so different from the ordinary arithmetic of finite approximate numbers? Why is normalization needed? Where do subnormal numbers and a signed zero come from, when ordinary arithmetic has neither? Why can't you tell from a result how many of its digits are correct? I collected my questions in the post [Binary arithmetic for decimal computations: problems](/2026/05/12/binary-arithmetic-problems/).
 
-The IEEE 754 floating-point standard has served computing well for decades — but it carries fundamental limitations that become increasingly problematic in modern hardware design: subnormal number penalties, signed zero ambiguity, FPU dependency, and fixed precision. A more detailed look at the problems we see arising from the use of the IEEE 754 standard is presented in the post — [Binary arithmetic for decimal computations: problems](/2026/05/12/binary-arithmetic-problems/).
+After some thought I arrived at the **NPAT** concept: treat a floating-point number simply as an integer with a scale. Then much of what complicates IEEE 754 simply does not arise. The first practical test of this idea is the NPAt SKq addition algorithm: on an integer ALU alone it gives the same result as the standard, bit for bit.
 
-This site presents research on an alternative approach: the **NPAt format** — a new representation of finite real numbers that addresses these limitations while remaining fully compatible with existing software. Alongside NPAt, this site is also where I publish shorter notes and reflections on numerical computing more broadly — not all of them tied to NPAt directly.
+Here I share my thoughts as the work goes on. These are not papers or documentation, but rather a working diary: hypotheses, observations, sometimes mistakes. If you see that I am wrong about something, please say so in the comments under the post. A debate interests me more than agreement.
 
----
-
-## NPAt Project
-
-**NPAt (Number with Point After t)** is a new numerical format and computational paradigm. The first algorithm built on the NPAt format — NPAt SKq — demonstrates:
-
-- **×1.55–2.68 faster** than hardware FPU (`ADDSD`) for repeated addition of a constant addend (x1 + x2 + x2 + …); for general sequential accumulation the hardware FPU is faster
-- **Bit-exact IEEE 754 compatibility** — verified to 50 decimal places over 10⁹ iterations
-- **No FPU required** — integer ALU only
-- **No subnormal numbers** — all values handled by the same algorithm
-- **Explicit exact zero** — resolves ±0 ambiguity in IEEE 754
-- **User-controlled precision** — parameter `t` from 4 to 53 bits
-
-### Repositories
-
-| Repository | Description |
-| --- | --- |
-| [NPAt-Core-Research](https://github.com/yur-spiridonov/NPAt-Core-Research) | Theoretical foundation of the NPAt format |
-| [NPAt-SKq-addition](https://github.com/yur-spiridonov/NPAt-SKq-addition) | NPAt SKq — addition bit-exact with IEEE 754, benchmarks and results — open source |
-
-## Other Projects
-
-**[fast-float-compare](https://github.com/yur-spiridonov/fast-float-compare)** — a small, standalone header-only C++ library. Not part of the NPAt format; it's a general property of the IEEE 754 bit layout, useful on its own: a branchless equality check for `double`/`float` using a fixed, physically-motivated 1-ULP threshold instead of a caller-chosen epsilon.
-
----
-
-## Topics
-
-Posts on this site are tagged by topic. Recurring tags include `NPAt`, `IEEE754`, `floating-point`, and `numerical-computing` — see the full post list below for everything published so far.
-
----
+Formal materials are on GitHub: [the NPAT concept](https://github.com/yur-spiridonov/NPAt-Core-Research) · [the NPAt SKq algorithm](https://github.com/yur-spiridonov/NPAt-SKq-addition) · [fast-float-compare](https://github.com/yur-spiridonov/fast-float-compare)

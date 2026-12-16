@@ -1,5 +1,5 @@
 title: Iouri Spiridonov
-description: Independent researcher in numerical computing and CPU architecture. Author of the NPAt format — an alternative to IEEE 754 floating-point arithmetic.
+description: Notes by Iouri Spiridonov on how computers calculate with floating-point numbers, and on the NPAT concept — a floating-point number as an integer with a scale.
 author: Iouri Spiridonov
 email: ""
 theme: minima

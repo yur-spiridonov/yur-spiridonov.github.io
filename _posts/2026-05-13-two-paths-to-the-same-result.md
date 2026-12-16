@@ -5,6 +5,8 @@ date: 2026-05-13
 author: Iouri Spiridonov
 ---
 
+*Note, December 2026. This post was written for the earlier version of the algorithm. The speed figures in the table have been corrected: the hardware FPU is outpaced only for repeated addition of a constant addend, and some statements about normalization are inaccurate. What I have revisited is in the post [What I got wrong — and what held up](/2026/12/16/what-i-got-wrong-and-what-held-up/). Current code: [NPAt-SKq-addition](https://github.com/yur-spiridonov/NPAt-SKq-addition).*
+
 The problem of floating-point computation on processors without a hardware FPU is not new. In 2004, researchers at INRIA (Bertin, Brisebarre, Dupont de Dinechin et al.) published "A floating-point library for integer processors" — a C library for IEEE 754 single precision arithmetic on processors without a hardware FPU, specifically targeting VLIW cores of the ST200 family.
 
 This work deserves attention: the authors solved a real engineering problem and obtained a measurable result — approximately 30% speedup over the previous library with full IEEE 754 compliance. However, the fundamental approach remained unchanged: reproduce the IEEE 754 mechanism using integer ALU operations.
