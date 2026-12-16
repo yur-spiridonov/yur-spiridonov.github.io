@@ -6,6 +6,8 @@ author: Iouri Spiridonov
 tags: [NPAt, IEEE754, floating-point, numerical-computing]
 ---
 
+*NOTE (December 2026): This post presents my working hypothesis for discussion, not an established result. I would welcome critical comments and counter-arguments.*
+
 Every programmer who has worked with floating-point numbers has encountered this problem. You expect two numbers to be equal — and they are not. Or you subtract one from the other and get a result that looks wrong.
 
 Here is a concrete example:
